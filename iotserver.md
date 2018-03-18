@@ -2,7 +2,7 @@ Der Iot Server reagiert standart mässig auf port 5050
 
 wird mit einem JSON string gesteuert 
 
-das erste was er immer brauch ist Funktion:x
+das erste was er immer brauch ist funktion:x
 
 * [funktion]
 * * [add]
@@ -24,3 +24,26 @@ gibt den IotSlave standart werte wieder unterschiedliche standart werte wieder
 1. ['kill'] programm terminiern
 
 * * [timeslice]
+
+gibt array mit den verfügbaren zeiten wieder
+
+* * [sensor]
+
+neue variable (sensor:x)
+
+* [sensor]
+* * [new]
+
+gibt als rückwert einen 10 stelligen schlüssel wieder
+
+* * [start]
+
+gibt dem iotslave ein Start signal wenn ein multiplexer installiert ist 
+
+* * [deliver]
+
+wenn der iotslave daten von den sensoren sendet
+
+* * [return]
+
+gibt ein array mit allen daten wieder 
