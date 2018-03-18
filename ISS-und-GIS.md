@@ -39,13 +39,10 @@ dieser block wird vollständig vom system generiert
 
 wird auch vom system gesetzt
 
-Update, wird an alle clients verteilt
-
-es setzt neue werte im GIS oder fügt neue clients/funktionen ins GIS ein
+Update, wird an alle clients verteilt. es setzt neue werte im GIS oder fügt neue clients/funktionen ins GIS ein
 
 Target, hier wird ein befehl an ein system gesendet. 
-
-es wird vom server direkt an client weiter gegeben und auch dort nur im ziel system verarbeite
+es wird vom server direkt an client weiter gegeben, und auch dort nur im ziel system verarbeitet.
 
 * * * [new]
 
