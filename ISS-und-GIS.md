@@ -54,11 +54,9 @@ es wird vom server direkt an client weiter gegeben, und auch dort nur im ziel sy
 * * * [id] eindeutiger name im Ziel system
 * * * [value] wert der neu ist 
 
-werde nur bei [update]
+diese werte wird nur gesetzt bei [update]
 * * * [typ] single digit (1/0)/hex (0-255)/text 
 * * * [new]
-
-dieser wert wird nur gesetzt bei [update]
 
 ['new'] = 0
 
@@ -68,5 +66,19 @@ wenn nur ein Value im GIS geupdatet wird
 wenn das system neu ist und auch im GIS komplett eingerichtet werden muss
 
 
+### GIS
 
+wird jedem plugin/webhost zur verfügung gestellt.
 
+es ist ein grosses Array welches einen einen relativ einfachen aufbau hat. 
+
+* [host]
+* * [zone]
+* * * [system]
+* * * * [name]
+* * * * * [ID]
+* * * * * * [typ]
+* * * * * * [name]
+* * * * * * [value]
+
+es wird vom system geplegt und benötigt keine veränderung. 
