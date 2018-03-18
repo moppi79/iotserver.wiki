@@ -32,16 +32,23 @@ wird vom system ist system generiert
 * * * [zone]
 * * * [system]
 * * * [name]
+
 dieser block wird vollständig vom system generiert
 
 * * [target] or [update]
+
 wird auch vom system gesetzt
+
 Update, wird an alle clients verteilt
+
 es setzt neue werte im GIS oder fügt neue clients/funktionen ins GIS ein
+
 Target, hier wird ein befehl an ein system gesendet. 
+
 es wird vom server direkt an client weiter gegeben und auch dort nur im ziel system verarbeite
 
 * * * [new]
+
 dieser wert wird nur gesetzt bei [update]
 
 * * * [host]
