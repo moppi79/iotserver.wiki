@@ -6,11 +6,10 @@ der komplett aufbau
 ***
 
 * [10 stellige zufalls zahl]
-* * -['sender']
-* * * --[host]
-* * * --[zone]
-* * * --[system]
-* * * --[name]
-
--[]
+* * [sender]
+* * * [host]
+* * * [zone]
+* * * [system]
+* * * [name]
+**  [data]
 -[]
