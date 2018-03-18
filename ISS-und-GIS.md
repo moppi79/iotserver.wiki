@@ -24,7 +24,8 @@ der komplett aufbau
 ***
 
 * [10 stellige zufalls zahl]
-\n wird vom system ist system generiert
+
+wird vom system ist system generiert
 
 * * [sender]
 * * * [host]
