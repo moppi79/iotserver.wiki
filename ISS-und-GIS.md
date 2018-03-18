@@ -5,12 +5,12 @@ wo mit die  Status veränderugen mitgeteilt werden.
 der komplett aufbau 
 ***
 
-[10 stellige zufalls zahl]
--['sender']
---[host]
---[zone]
---[system]
---[name]
+* [10 stellige zufalls zahl]
+* * -['sender']
+* * * --[host]
+* * * --[zone]
+* * * --[system]
+* * * --[name]
 
 -[]
 -[]
