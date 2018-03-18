@@ -10,14 +10,14 @@ er bekommt seine eigene Konfig zu gespielt
 
 rückgabe wert ist dann 
 
-ret = {}
-ret['ram'] die eigene konfig die er immer wiederzurück gespielt bekommt
+`ret = {}`
+`ret['ram'] die eigene konfig die er immer wiederzurück gespielt bekommt`
 
-ret['iot'] = {}
-ret['iot'][laufendenummer] = {}
-ret['iot'][laufendenummer][id] = 'pin name (lampe,schalter-links,display mitte, etc)'
-ret['iot'][laufendenummer][typ] = 'singledigit,hex,text'
-ret['iot'][laufendenummer][value] = 'x'
+`ret['iot'] = {}`
+`ret['iot'][laufendenummer] = {}`
+`ret['iot'][laufendenummer][id] = 'pin name (lampe,schalter-links,display mitte, etc)'`
+`ret['iot'][laufendenummer][typ] = 'singledigit,hex,text'`
+`ret['iot'][laufendenummer][value] = 'x'`
 
 ret['iss'][laufendenummer] <-- muss implemtiert werden, zum auto install in plugins für zeit steuerung etc.
 
