@@ -1,6 +1,6 @@
-das ganze ist noch im bau 
+ein IoT-Framework,das ganze ist noch im bau 
 
-aber es das ganze besteht aus zwei servern 
+es besteht aus zwei servern 
 [IoT server](https://github.com/moppi79/iotserver/wiki/iotserver) und dem [IoT Slave](https://github.com/moppi79/iotserver/wiki/iotslave)
 
 der IoTserver ist mehr ein proxy. er verwaltet die gesammtheit der clients und verteilt die die [ISS](https://github.com/moppi79/iotserver/wiki/ISS-und-GIS) nachrichten 
