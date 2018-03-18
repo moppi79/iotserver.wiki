@@ -40,5 +40,9 @@ ret['ram'] = den eigenen ram wieder zurück spielen
 es wird nur bei einem veränderten wert von einem pin erst wieder ein ISS zurück gesendet und es reichen nur id und value
 
 ret['iss'] =  {}
+
 ret['iss'][laufendenummer][id]
+
 ret['iss'][laufendenummer][value]
+
+den rest erledigt das backend
