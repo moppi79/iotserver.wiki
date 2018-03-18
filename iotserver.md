@@ -19,8 +19,8 @@ gibt den IotSlave standart werte wieder unterschiedliche standart werte wieder
 
 1. ['sensor'] er soll sensor daten ausgeben
 1. ['update'] wenn sich mehr daten im server befinden
-* ['tsupdate'] wenn der timeslot sich updaten soll
-* ['stop'] jegliche ausführung unterbinden
-* ['kill'] programm terminiern
+1. ['tsupdate'] wenn der timeslot sich updaten soll
+1. ['stop'] jegliche ausführung unterbinden
+1. ['kill'] programm terminiern
 
 * * [timeslice]
