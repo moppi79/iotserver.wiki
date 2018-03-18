@@ -54,7 +54,7 @@ es wird vom server direkt an client weiter gegeben, und auch dort nur im ziel sy
 * * * [id] eindeutiger name im Ziel system
 * * * [value] wert der neu ist 
 
-werde nur bei [update][new] = 1 benötigt
+werde nur bei [update]
 * * * [typ] single digit (1/0)/hex (0-255)/text 
 * * * [new]
 
