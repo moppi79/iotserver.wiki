@@ -11,5 +11,5 @@ der komplett aufbau
 * * * [zone]
 * * * [system]
 * * * [name]
-**  [data]
+* * [data]
 -[]
