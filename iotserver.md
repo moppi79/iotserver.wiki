@@ -17,10 +17,10 @@ löscht den IoT client aus seinem speicher und gibt den client den stop befehl
 
 gibt den IotSlave standart werte wieder unterschiedliche standart werte wieder 
 
-*['sensor'] er soll sensor daten ausgeben
-*['update'] wenn sich mehr daten im server befinden
-*['tsupdate'] wenn der timeslot sich updaten soll
-*['stop'] jegliche ausführung unterbinden
-*['kill'] programm terminiern
+* ['sensor'] er soll sensor daten ausgeben
+* ['update'] wenn sich mehr daten im server befinden
+* ['tsupdate'] wenn der timeslot sich updaten soll
+* ['stop'] jegliche ausführung unterbinden
+* ['kill'] programm terminiern
 
 * * [timeslice]
