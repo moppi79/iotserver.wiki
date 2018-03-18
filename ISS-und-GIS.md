@@ -44,19 +44,28 @@ Update, wird an alle clients verteilt. es setzt neue werte im GIS oder fügt neu
 Target, hier wird ein befehl an ein system gesendet. 
 es wird vom server direkt an client weiter gegeben, und auch dort nur im ziel system verarbeitet.
 
+* * * [host] ziel host
+* * * [zone] zone auf dem Ziel host
+* * * [system] target system I²C/SPI/Plugin
+* * * [name] name des ziels
+
+
+* * [data]
+* * * [id] eindeutiger name im Ziel system
+* * * [value] wert der neu ist 
+
+werde nur bei [update][new] = 1 benötigt
+* * * [typ] single digit (1/0)/hex (0-255)/text 
 * * * [new]
 
 dieser wert wird nur gesetzt bei [update]
 
-* * * [host]
-* * * [zone]
-* * * [system]
-* * * [name]
-* * [data]
-* * * [id]
-* * * [value]
-* * * [typ]
-* * * [new]
+['new'] = 0
+
+wenn nur ein Value im GIS geupdatet wird
+
+['new'] = 1
+wenn das system neu ist und auch im GIS komplett eingerichtet werden muss
 
 
 
