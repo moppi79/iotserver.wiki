@@ -47,3 +47,6 @@ wenn der iotslave daten von den sensoren sendet
 * * [return]
 
 gibt ein array mit allen daten wieder 
+
+* [iot]
+Befindet sich noch im aufbau 
