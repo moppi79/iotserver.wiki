@@ -13,9 +13,11 @@ ein neuer iot slave wird angemeldet
 
 löscht den IoT client aus seinem speicher und gibt den client den stop befehl
 
+
+
 * [iot]
-
-
+* * [all_in]
+System Funktion
 
 ####
 
